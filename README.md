@@ -1,43 +1,43 @@
-# Password Generator App
+# Password Generator
 
-![Password Generator App](./screenshot.png)
+![Password Generator](./screenshot.png)
 
-## Description
+Makes strong random passwords in your browser. Nothing is sent to a server, and passwords are never saved.
 
-The Password Generator App is a simple web application built using Next.js, Material UI, and Styled Components. It allows users to generate secure and random passwords with various customizable options. This app provides a user-friendly interface and ensures the generation of strong passwords for improved online security.
+Live site: https://password-generator-zeta-rust.vercel.app
 
 ## Features
 
-- Generate random passwords with customizable options.
-- Choose the length of the password.
-- Include uppercase letters, lowercase letters, numbers, and special characters in the password.
-- Copy generated passwords to the clipboard.
-- Responsive design for a seamless experience on different devices.
+- Passwords from 8 to 64 characters, using the browser's secure random generator.
+- Choose uppercase, lowercase, numbers and symbols. Every type you pick appears at least once.
+- Skip look-alike characters, such as l, 1, O and 0.
+- Numbers and symbols have their own colours, so a password is easy to read and type.
+- A strength rating with an estimate of how long the password would take to guess. The page colour changes with it.
+- Copy in one click. Your settings are remembered for next time.
+- Works on phones, with a keyboard and with screen readers.
+
+The estimate assumes an attacker who tries 100 billion passwords a second.
 
 ## Technologies Used
 
-- [Next.js](https://nextjs.org/): A React framework for building server-rendered React applications.
-- [Material UI](https://material-ui.com/): A popular React UI framework for designing modern and responsive user interfaces.
-- [Styled Components](https://styled-components.com/): A library for styling React components with CSS-in-JS.
+- [Next.js](https://nextjs.org/) and [React](https://react.dev/)
+- [styled-components](https://styled-components.com/)
 
 ## Getting Started
 
-To run the Password Generator App locally, follow these steps:
+You need [Node.js](https://nodejs.org/) 26.
 
-1. Clone the repository to your local machine:
+```bash
+git clone https://github.com/Mukesh-Sharma400/Password-Generator.git
+cd Password-Generator
+npm install
+npm run dev
+```
 
-   ```bash
-   git clone https://github.com/Mukesh-Sharma400/Password-Generator.git
-   ```
+Then open http://localhost:3000.
 
-2. Install all dependencies by navigating to the project's root directory and running the following command:
+Run the checks with `npm test` and `npm run lint`.
 
-   ```bash
-   npm install
-   ```
+## Author
 
-3. Start the project by running the following command into the project's root directory:
-
-   ```bash
-   npm start
-   ```
+[Mukesh Sharma](https://mukesh-sharma.vercel.app/)
